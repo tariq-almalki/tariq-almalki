@@ -23,7 +23,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
                             </svg>
-                            Followed by 10 users
+                            Followed by 11 users
                         </div>
                     </section>
                     <section>
@@ -127,7 +127,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
                             </svg>
-                            Starred 4537 repositories
+                            Starred 4540 repositories
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -404,10 +404,11 @@
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                         <path fill-rule="evenodd" d="M5.5 3.5a2 2 0 100 4 2 2 0 000-4zM2 5.5a3.5 3.5 0 115.898 2.549 5.507 5.507 0 013.034 4.084.75.75 0 11-1.482.235 4.001 4.001 0 00-7.9 0 .75.75 0 01-1.482-.236A5.507 5.507 0 013.102 8.05 3.49 3.49 0 012 5.5zM11 4a.75.75 0 100 1.5 1.5 1.5 0 01.666 2.844.75.75 0 00-.416.672v.352a.75.75 0 00.574.73c1.2.289 2.162 1.2 2.522 2.372a.75.75 0 101.434-.44 5.01 5.01 0 00-2.56-3.012A3 3 0 0011 4z"/>
                     </svg>
-                    10 followers
+                    11 followers
                 </h2>
                 <div class="row">
                     <section class="people">
+                        <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGAABAAMBAAAAAAAAAAAAAAAABwMFCAb/xAAsEAABBAEDAgQFBQAAAAAAAAABAgMEEQUABhITIQcUQXExUVJhgRUWIjJC/8QAGAEAAgMAAAAAAAAAAAAAAAAAAwUBAgT/xAAcEQABBQEBAQAAAAAAAAAAAAABAAIDESESMSL/2gAMAwEAAhEDEQA/AFVlhI9Bo72T4gzMzvHINtvxosCM4lDIDBW4oFfC7ur/AB66u/EvMZ7C4BuTtuExKcLhD/VTz6bdHuByT3utZ32dK3LjMo61g4ZkTHwCpp1m7AN/V89Q4GrCLEGk/Xi0TgfGLE5zdhwcXJzAVEtsyXYjYbdWPQd7F96vVz+sTJbjh8zyS0stA9FHcDWc22NyPxozEXacYmM8qUl1EdZUCVizz6p7W3VfIn56ctn7zcawLJzGDU3kXFuOPpQwpA5FZr+NKrtXqdFb5qzOjcDqqv3rBzuKnwlNOR3Fsq48iCF0Ph76IIORbx09+ew+fMOJpNf4QBXAe/rpviYrHbc4NQcfFcLqrK5LQdUn2J+GpXsEnIsqInzYUV5CELiQumw0Qr42EotV/cnSuKR/FyGymBjo4hbw13YtqJ5d5mXK6TfS4s2tX9jVfatLGMSiZDbfd83GUvv0n08Fp9xeul27srG4cFOMdkRlrTSnG+mFn88dTP4WMXCVrfWr6lLs6O6TkYqtiDjq/9k=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAIAAAD9b0jDAAAACXBIWXMAAAsTAAALEwEAmpwYAAACUUlEQVR4nGP4TwPAMGro8ArTv29f/9iz/dO0yZ+mTPw0ddKraZM/nz1DvqG/Lpx5k5H1SEP3kYrWMyurRzYmF1Tlz6nInVeVfzl/LjmGfl44/7Gm3iMVLQh6YmDywsX6uLLcTkWZPYoyx6zNSDb044QJcOMg6Jmt7TNN5aeayudU5XcoyuxUVyLN0E/TpqCZ+EhF63WA5zNNZQi6rqZ4xNyYBEN/Xb0MCURk9CrI/46jxU01hetqCldV5a+oyt/29CDB0FfJKWgmPrW0euVhv19KYK0I1wkl6fPguHoSGUOsoX/u3Xykpo1iooXlCzuzZ5rKFxUlp/MwTuVj2SQtcklZ8XVWHrGGfl2xFMXXAb4vbEwh4fhIXXEyL0sPH2s7P/tRWbm31XXEGvqxq+2Fl8cTI9Nn1tavY4LvWBo+1lCCx89CEZ52fvYuQbadUhLvu/uINfR9TeVDB/PnhlrPNJVvqCkcVJI5D4kWdcXHGkpbpEU6Bdh6BFnWiAt9nDOPWEPv5eecUZF7CnbdaRW5HYoyp8H5B4RU5C8oKk4X5uwSZJknyvN5zTpiDb2Qm3laRe6euuJTDaW9ijI7FGUOgB17XkX+toraIxWtm4pqs0S4+oVYv+7dT6yhDxbOP6sid0VV/q664g6woTsUZY4qylxTUrmvrAGJvbtK6vNEuT+dOUOsoX9//bxfVnReS+WMivwWRZmN2qorTfWWO1quDfTckhi5rzDrTFPdrSkTny9d8vPDe2INhYC/v379+vjh/9+//0kHDGToGTUUPxg6YQoA6wnTrdec98cAAAAASUVORK5CYII=" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAFwABAQEBAAAAAAAAAAAAAAAABwYIA//EAC0QAAEDAgUDAwIHAAAAAAAAAAECAwQFEQAGEhMxByEiMkFRYYEUFRdxkaHw/8QAFwEAAwEAAAAAAAAAAAAAAAAAAgMEBf/EAB4RAAEFAAIDAAAAAAAAAAAAAAEAAgMEERIxBSFB/9oADAMBAAIRAxEAPwDUZNsQH59VUOSI0t1r8YFLXtMgeCAuw+p9rn64parmBinytlxC1AC6iOR+w98B3UfNMdM94w5r0ZAkhxSUE6vC9r2sbEk9u/GMu1Ya4gRu6OFW1oifZCvIOcarNqdOYpq48htcjbeBAJKPexHxhRxm/p1mNLmaYsp9sru4Sp1adv13HZP+++NIJ8gCnjD6Ly4HTqC4wNIwI76mRFxWHamt8NxUAbhJ9J7Dj44wJZol0BMbdqEhl6a+3eOttRKr99HH35xqmTFZmMrakoC2ljQtB4UPg4lv00yepepVBhEjjw9PlftiKbxofMHtOb2nQ3eMXAhAdCeRTorciWrQ6bXSo6O/cgfwMO/Tqtyanlhhya0HHWjtbiOFgAWP946q6c5U0hK6QhxKF6khx5xVjpt7qxRwKRApsZEaHGbbZR6UgcYphqmPopctgP8Ai//Z" width="28" height="28" alt="" />
                         <img class="avatar" src="data:image/jpg;base64,/9j/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCAAcABwDASIAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABQcCAwQG/8QAMBAAAQMCBAMGBQUAAAAAAAAAAQIDBAURAAYhMRITQRQjUWFxkQcVFiIygaHR0vD/xAAWAQEBAQAAAAAAAAAAAAAAAAACAwX/xAAeEQACAgICAwAAAAAAAAAAAAABAgADBBEhMRITUf/aAAwDAQACEQMRAD8AhR8oB+bLiSEmOAe6IHj5+uOqap5DTkAxHqihk8txxtOiNNB5n020xhodefUGoxaZbWju3C4bDbfxBOCiqu1T6jNYdkvDjIdcLJSgJuhBCxfU7EH0xmV2vUpOuZOjGTIfTGHKDBjvsdpbH2LJsLa3v1HjfG/6NlTSp9dSKOI6AACwxXl6swodDCkFx5x152QlIGo5iyQL9DqMEWq+lSAXW+FZ3AXtjQc+xQWEgK0qcgGJOtZoboVKD8WI0ZbiuWkOpBGxN/8AHrjTlFJlu02qZhdjzXkwJVXkIeZFuSlYbbbFjoLpWf5vgJ8aUJjU/LqWkhIUpxR8zykf2OI1GY8zS6tyyBw5egMDTZDi2VLH6lR98KmpPDruKs65gql50q8SXJkdpK1yXVOKSdrrNzYdMM2lSnqnTYsvm8KVtiwv7/vfCG/F+IkbKJv7Ya2UlK+Qxhxq0uN/PCyqQwEB+z//2Q==" width="28" height="28" alt="" />
@@ -459,7 +460,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 1 Jan 2027, 08:47:39 (timezone Asia/Riyadh) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 2 Jan 2027, 08:13:52 (timezone Asia/Riyadh) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
